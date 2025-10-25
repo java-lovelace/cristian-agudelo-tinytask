@@ -2,17 +2,6 @@
 
 A simple yet effective To-Do application built with Spring Boot for the backend and vanilla JavaScript, HTML, and Tailwind CSS for the frontend. Manage your tasks with ease! ✨
 
-## Table of Contents
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Getting Started](#getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Backend Setup](#backend-setup)
-  - [Frontend Setup](#frontend-setup)
-- [API Endpoints](#api-endpoints)
-- [Usage](#usage)
-- [Contributing](#contributing)
-- [License](#license)
 
 ## Features ✨
 - **Create Tasks**: Add new to-do items. ➕
@@ -96,5 +85,3 @@ Contributions are welcome! If you have any suggestions, bug reports, or want to 
 5. Push to the branch (`git push origin feature/your-feature-name`).
 6. Open a Pull Request.
 
-## License 📄
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. (Note: A LICENSE file is not provided in the current context, but it's good practice to include one.)
